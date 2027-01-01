@@ -1,0 +1,4 @@
+Train dagger: True, ppo_step: 500000, dpo_train: True | Obs_norm: False | env num: 4 | Dagger reward: -184.266,1220.424,1827.730,244.992,854.758,1526.760 | PPO reward: -231.344,1343.220,1828.216,593.990,1102.035,1595.752 
+Train dagger: True, ppo_step: 500000, dpo_train: True | Obs_norm: False | env num: 4 | Dagger reward: nan,nan,nan,nan,nan,nan | PPO reward: nan,nan,nan,nan,nan,nan 
+Train dagger: True, ppo_step: 500000, dpo_train: True | Obs_norm: False | env num: 4 | Dagger reward: -259.130,1214.769,1831.919,289.989,860.289,1522.000 | PPO reward: -243.680,1274.361,1833.311,574.632,980.221,1528.954 
+Train dagger: True, ppo_step: 500000, dpo_train: True | Obs_norm: False | env num: 4 | Dagger reward: -154.615,1215.343,1827.216,207.417,912.333,1527.532 | PPO reward: nan,nan,nan,nan,nan,nan 
